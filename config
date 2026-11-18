@@ -12,7 +12,7 @@
 # ░▓ mirror ▓ http://cirrus.turtil.net
 # ░▓▓▓▓▓▓▓▓▓▓ #░░░░░░░░░░
 article-sort-order  desc
-auto-reload        no
+auto-reload        no 
 #browser             firefox %u
 browser             ~/.config/piper
 confirm-exit        no
@@ -42,7 +42,7 @@ bookmark-cmd /home/cirrus/scripts/newsbeuter_bookmarks_surfraw.sh
 # Note: macro prefix key ( default: , )
 external-url-viewer "urlview"
 macro v set browser "mpv"; open-in-browser ; set browser piper
-macro b set browser "brave"; open-in-browser ; set browser piper
+macro b set browser "zen-browser"; open-in-browser ; set browser piper
 macro t set browser "peerflix"; open-in-browser ; set browser peerflix
 macro w set browser "w3m"; open-in-browser ; set browser piper
 macro p set browser "dmenuhandler"; open-in-browser ; set browser piper
