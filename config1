@@ -10,14 +10,9 @@
 #macro O set browser ~/.config/newsboat/mpv.sh ; open-in-browser-and-mark-read ; set browser $BROWSER
 
 #macro m set browser "mpv %u </dev/null &>/dev/null &" ; open-in-browser-and-mark-read
-macro m set browser "mpv %u </dev/null &>/dev/null &" ; open-in-browser-and-mark-read ;
-macro O set browser w3m
-external-url-viewer "urlview"
-macro v set browser "mpv"; open-in-browser ; set browser piper
-macro b set browser "brave"; open-in-browser ; set browser piper
-macro t set browser "peerflix"; open-in-browser ; set browser peerflix
-macro w set browser "w3m"; open-in-browser ; set browser piper
-macro p set browser "dmenuhandler"; open-in-browser ; set browser piper
+macro m set browser "mpv %u </dev/null &>/dev/null &" ; open-in-browser-and-mark-read ; 
+macro O set browser w3m 
+
 
 
 # colors
@@ -33,5 +28,5 @@ color article              color255 color0
 
 
 # highlights
-highlight article "^(Feed|Title|Link|Date|Author):.*$" color31 color0
+highlight article "^(Feed|Title|Link|Date|Author):.*$" color31 color0 
 highlight article "https?://[^ ]+" color9 color0 protect
